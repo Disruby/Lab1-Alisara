@@ -1,0 +1,54 @@
+/*set font*/
+
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');    
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "'PT Serif', serif";   
+}
+
+body {
+    background: linear-gradient(105deg, #fadddd, #fba3a7 60%, #f4fadd 100%);
+    min-height: 100vh;
+    background-attachment: fixed;
+
+}
+
+#nav-bar {
+    height: 80px;
+    background: #5b1635;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px 0px 50px;
+}
+
+#nav-bar .logo {
+    font-size: 47px;
+    color: #f1c577;
+    font-weight: bold;
+}
+
+#nav-bar .nav-bar-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+#nav-bar .nav-bar-links li a {
+    text-decoration: none;
+    color: #f1c577;
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    padding: 8px 10px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+#nav-bar .nav-bar-links li a:hover {
+    background: #f99292;
+    color: #5b1635;
+}
